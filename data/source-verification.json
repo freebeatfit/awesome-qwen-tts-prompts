@@ -1,0 +1,8 @@
+{
+  "https://docs.qwencloud.com/developer-guides/speech/tts": 200,
+  "https://docs.qwencloud.com/developer-guides/speech/voice-list/qwen-audio-tts": 200,
+  "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash/api": 200,
+  "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/flash/examples": 200,
+  "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/plus/api": 200,
+  "https://fal.ai/models/alibaba/qwen-audio-3.1-tts/plus/examples": 200
+}
