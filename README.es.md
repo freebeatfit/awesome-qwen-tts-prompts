@@ -930,4 +930,4 @@ Usa estas recetas en Claude Code o Codex, o genera voz hoy en un clic: **[Prueba
 
 Marca el repositorio con una estrella para encontrarlo después.
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts

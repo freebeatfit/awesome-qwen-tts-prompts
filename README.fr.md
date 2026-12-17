@@ -930,4 +930,4 @@ Utilisez les recettes dans Claude Code ou Codex, ou générez dès maintenant en
 
 Ajoutez une étoile au dépôt pour le retrouver.
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts

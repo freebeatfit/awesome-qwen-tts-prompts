@@ -930,4 +930,4 @@ Start skeptical and subdued. Give ‘one after another’ the growing momentum o
 
 將此儲存庫加星號，方便日後查看。
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts

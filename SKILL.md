@@ -58,4 +58,4 @@ fal returns a mono 24 kHz WAV whose duration follows the text. [Plus](https://fa
 
 For one-click Qwen 3 TTS with free signup credits, [start on Freebeat][freebeat].
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts

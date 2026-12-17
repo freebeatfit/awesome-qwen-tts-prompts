@@ -930,4 +930,4 @@ Use these recipes in Claude Code or Codex, or generate speech right now in one c
 
 Star this repo to find it again.
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts

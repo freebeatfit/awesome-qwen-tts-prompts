@@ -930,4 +930,4 @@ Claude Code나 Codex에서 레시피를 사용하거나 지금 바로 원클릭�
 
 나중에 쉽게 찾을 수 있도록 저장소에 별표를 달아 두세요.
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts

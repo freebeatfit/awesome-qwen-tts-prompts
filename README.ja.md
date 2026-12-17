@@ -930,4 +930,4 @@ Claude Code や Codex から利用できます。今すぐワンクリックで�
 
 スターを付けて、あとで見つけやすく。
 
-[freebeat]: https://freebeat.ai/music-generator/qwen-3-tts
+[freebeat]: https://freebeat.ai/music-generator/qwen-audio-3.1-tts
